@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{RQ1: confusable brand-name pairs with different compositions by risk tier (generic-named products excluded). Critical = a high-alert drug is involved and the compositions differ.}
+\label{tab:rq1}
+\small
+\begin{tabular}{lrrr}
+\toprule
+Tier & Declared threshold & Strict cut-off 0.9 & Runner-up scorer \\
+\midrule
+Critical & 334,944 & 9,454 & 596,155 \\
+  of which different ingredients & 317,640 & 8,012 & – \\
+  of which same ingredients, other dose & 17,304 & 1,442 & – \\
+High & 2,642,435 & 66,599 & 4,681,223 \\
+Moderate & 1,161,505 & 62,320 & 1,829,319 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize Declared threshold = out-of-fold max-F1 threshold of the audit scorer (0.342). A different dose of the same ingredients counts as a different composition (strength mix-up of a high-alert drug).
+\end{table}

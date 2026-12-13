@@ -1,0 +1,58 @@
+# DawaSafe app theme (Streamlit reads this from the directory `streamlit run` is started in: the repo root).
+# Colours: calm blue primary; red/orange/amber/green are reserved for risk tiers (app/styles.css).
+
+# Light and dark: both sections are defined, so Streamlit's own widgets (inputs, dataframes, menus) follow the
+# user's system setting by default ("Custom Theme Auto"). The app's toggle (app/theme.py) can override it; the
+# CSS variables in app/styles.css then restyle the page and widgets for the chosen mode.
+[theme]
+showWidgetBorder = true
+baseRadius = "0.75rem"
+buttonRadius = "full"
+linkUnderline = false
+# Inter is bundled in app/static/fonts (OFL 1.1, served by static serving below), so the app looks the same offline
+font = "Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
+chartCategoricalColors = ["#1D4ED8", "#60A5FA", "#0F766E", "#94A3B8", "#1E3A8A"]
+
+# keep these in sync with the --ds-* variables in app/styles.css (and app/theme.py PALETTES)
+[theme.light]
+primaryColor = "#1D4ED8"
+backgroundColor = "#F5F7FB"
+secondaryBackgroundColor = "#EEF2F8"
+textColor = "#0F172A"
+borderColor = "#E2E8F0"
+linkColor = "#1D4ED8"
+blueTextColor = "#1D4ED8"
+
+[theme.dark]
+primaryColor = "#3B82F6"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#172238"
+textColor = "#E2E8F0"
+borderColor = "#26334D"
+linkColor = "#8AB4FF"
+blueTextColor = "#8AB4FF"
+dataframeHeaderBackgroundColor = "#172238"
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/Inter-latin-variable.woff2"
+weight = "100 900"
+style = "normal"
+unicodeRange = "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/fonts/Inter-latin-ext-variable.woff2"
+weight = "100 900"
+style = "normal"
+unicodeRange = "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF"
+
+[server]
+enableStaticServing = true
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[browser]
+gatherUsageStats = false
