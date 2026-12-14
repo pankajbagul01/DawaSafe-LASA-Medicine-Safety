@@ -209,6 +209,9 @@ directly in `results/app_screenshots/` are the earlier light-only set (app revis
   the preview does not use or invent medicine data. To publish it, create a Streamlit Community Cloud app
   for this GitHub repository with `app/streamlit_app.py` as the entry point. The full interactive app appears
   automatically only when a valid deployment export is available.
+- [Deploy the research preview to Streamlit Community Cloud](https://share.streamlit.io/deploy?repository=pankajbagul01%2FDawaSafe-LASA-Medicine-Safety&branch=main&mainModule=app%2Fstreamlit_app.py).
+  Sign in with GitHub, keep branch `main` and entry point `app/streamlit_app.py`, then choose **Deploy**.
+  Add the resulting `*.streamlit.app` URL here after Cloud finishes building the app.
 
 ## Paper material (Phase 8)
 
