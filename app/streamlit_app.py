@@ -17,11 +17,17 @@ sys.path.insert(0, str(ROOT / "src"))     # src layout without installing (e.g. 
 
 import streamlit as st  # noqa: E402
 
-import theme  # noqa: E402
-import ui  # noqa: E402
-
 st.set_page_config(page_title="DawaSafe: look-alike medicine names", page_icon="💊", layout="wide",
                    initial_sidebar_state="collapsed")
+
+if not (ROOT / "app" / "artifacts" / "manifest.json").is_file():
+    from preview import run as run_preview  # noqa: E402
+
+    run_preview()
+    st.stop()
+
+import theme  # noqa: E402
+import ui  # noqa: E402
 
 pages = [st.Page(ui.PAGES["home"], title="DawaSafe", default=True),
          st.Page(ui.PAGES["rx"], title="Check a prescription · DawaSafe", url_path="check-prescription"),

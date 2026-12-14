@@ -204,6 +204,11 @@ directly in `results/app_screenshots/` are the earlier light-only set (app revis
   published.
 - Entry point `app/streamlit_app.py`; dependencies `app/requirements.txt`; choose Python 3.12 in the app
   settings.
+- If `app/artifacts/manifest.json` is absent, the entry point automatically shows a **research preview**
+  based only on the checked-in `results/` summaries. Prescription checking and brand screening stay disabled;
+  the preview does not use or invent medicine data. To publish it, create a Streamlit Community Cloud app
+  for this GitHub repository with `app/streamlit_app.py` as the entry point. The full interactive app appears
+  automatically only when a valid deployment export is available.
 
 ## Paper material (Phase 8)
 
